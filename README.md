@@ -1,107 +1,164 @@
 <div align="center">
-  <h1>Hey 👋 What's up?</h1>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00FFAA&center=true&vCenter=true&width=600&lines=I'm+Dhia+Arfaoui;Final-year+Engineering+Student;Data+Science+%26+MLOps+Enthusiast" alt="Typing SVG" />
-</div>
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ffaa&height=200&section=header&text=Dhia%20Eddine%20Arfaoui&fontSize=44&fontColor=ffffff&fontAlignY=36" width="100%" alt="Dhia Eddine Arfaoui"/>
 
-<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=00C988&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student+%40+Paris+Dauphine-PSL;NLP+%C2%B7+RAG+%C2%B7+Agentic+Systems;From+notebooks+to+production+%F0%9F%9A%80" alt="AI and Data Science student. NLP, RAG, agentic systems."/>
+
+<p>
   <a href="https://dhia-edinne-arfaoui.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/dhia-edinne-arfaoui55/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:dhiaarfaoui32@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 Final-year **Master Student** at Université Paris Dauphine PSL, passionate about turning data into impact
-- 🔬 Focused on **Data Science**, **Machine Learning**, and **MLOps** (Machine Learning Operations)
-- 🌐 Check out my **portfolio**: [dhia-edinne-arfaoui.vercel.app](https://dhia-edinne-arfaoui.vercel.app/)
-- ✨ Creating bugs since 2023… and hopefully fewer of them every day 😅
-- 📚 Currently leveling up in end-to-end ML pipelines, model deployment & automation
-
-**"I love building models that don't just perform well in notebooks… but actually work in production."**
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<div align="left">
-
-**💻 Programming Languages**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" alt="Python" title="Python"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="Java" title="Java"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="JavaScript" title="JavaScript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="35" alt="C" title="C"/>
-<br><br>
-
-**🗄️ Databases**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="35" alt="PostgreSQL" title="PostgreSQL"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="35" alt="Oracle" title="Oracle"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="35" alt="SQLite" title="SQLite"/>
-<br><br>
-
-**🤖 Machine Learning, Deep Learning & AI**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="35" alt="TensorFlow" title="TensorFlow"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="35" alt="PyTorch" title="PyTorch"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="35" alt="Keras" title="Keras"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="35" alt="Scikit-Learn" title="Scikit-Learn"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="35" alt="Pandas" title="Pandas"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="35" alt="Numpy" title="Numpy"/>
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="35" alt="Hugging Face" title="Hugging Face"/>
-<img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="35" alt="LangChain" title="LangChain"/>
-<img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="35" alt="Ollama" title="Ollama"/>
-<br><br>
-
-**☁️ Data Engineering, Web & DevOps**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="35" alt="Spark" title="Spark"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" height="35" alt="Hadoop" title="Hadoop"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="35" alt="GCP" title="Google Cloud Platform"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35" alt="Docker" title="Docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="35" alt="FastAPI" title="FastAPI"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="35" alt="Flask" title="Flask"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="35" alt="Spring Boot" title="Spring Boot"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" alt="React" title="React"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="35" alt="Streamlit" title="Streamlit"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="Git" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35" alt="GitHub" title="GitHub"/>
+[About](#-about-me) • [Experience](#-experience) • [Projects](#-featured-projects) • [Stack](#%EF%B8%8F-tech-stack) • [Education](#-education--certifications)
 
 </div>
 
+---
+
+## 👋 About me
+
+I'm an AI engineer pursuing a **Master's in AI, Data and Agentic Systems** at Université Paris Dauphine-PSL. I build NLP, RAG and conversational AI systems, and I evaluate them with both quantitative metrics and qualitative analysis.
+
+🔭 **Research interests:** pluralistic and culturally grounded AI alignment, user modeling, persona simulation and evaluation, and frameworks for assessing diverse perspectives.
+
+```python
+dhia = {
+    "focus":     ["NLP", "RAG", "Agentic AI", "MLOps"],
+    "languages": {"English": "B2", "French": "C1"},
+    "motto":     "Models should work in production, not only in notebooks.",
+}
+```
+
+## 💼 Experience
+
+<details open>
+<summary><b>📈 Data Science Intern · Numeryx</b> (Feb 2026 – Jul 2026)</summary>
 <br>
 
+- Built an end-to-end traffic and revenue forecasting solution for the TollXpress toll network.
+- Benchmarked ARIMA, Prophet and LSTM for traffic, and linear regression, random forest and XGBoost for revenue, reaching **over 85% forecasting accuracy**.
+- Delivered predictions through REST APIs and an interactive dashboard.
+
+```mermaid
+flowchart LR
+    A[Data warehouse] --> B[ML models] --> C[REST API] --> D[Dashboard]
+```
+
+`Python` `scikit-learn` `TensorFlow` `FastAPI` `PostgreSQL` `Docker`
+</details>
+
+<details>
+<summary><b>🛡️ Data Science Intern · BIAT Assurances</b> (Jun 2024 – Aug 2024)</summary>
+<br>
+
+- Developed models estimating insurance claim probabilities, from data preparation to feature engineering.
+- Automated insurance workflows with Python and LangChain, including a stochastic analysis pipeline for bonus-malus classes.
+
+`Python` `LangChain` `SQL` `Flask` `scikit-learn` `Apache Airflow`
+</details>
+
+## 🚀 Featured projects
+
+<sub>Click a project to expand it.</sub>
+
+<details>
+<summary><b>💬 Conversational Document Q&A (RAG)</b></summary>
+<br>
+
+Ask questions in natural language over TXT, PDF and DOCX files, with document chunking, FAISS retrieval and answers grounded in a local Ollama model.
+
+`FastAPI` `PostgreSQL` `SQLAlchemy` `FAISS` `Ollama`
+
+➡️ [View repository](https://github.com/dhia1128/retrieval_augmented_generation_project)
+</details>
+
+<details>
+<summary><b>📊 Data Report Analyzer (LLM-assisted)</b></summary>
+<br>
+
+Profiles a dataset, infers column roles, computes statistics and writes a clear narrative with a Groq-hosted LLM through LangChain.
+
+`FastAPI` `Pandas` `LangChain` `Groq` `Docker`
+
+➡️ [View repository](https://github.com/dhia1128/automated_report_analysis_platform)
+</details>
+
+<details>
+<summary><b>🚦 TollXpress Forecasting</b></summary>
+<br>
+
+Traffic and revenue forecasting for a toll network.
+
+➡️ [View repository](https://github.com/dhia1128/TOLLYEXPRESS_pfe)
+</details>
+
+<details>
+<summary><b>⚖️ Legal Document Management Chatbot (NLP)</b></summary>
+<br>
+
+Encoder-decoder text generation plus TF-IDF classification and search, evaluated against baselines.
+
+`Python` `spaCy` `NLTK`
+</details>
+
+<details>
+<summary><b>🎮 Actor-Critic Reinforcement Learning (A2C)</b></summary>
+<br>
+
+A2C on CartPole-v1 with n-step returns, parallel environments and correct bootstrapping at truncation. Studies learning stability across seeds and under stochastic rewards.
+
+`PyTorch` `Gymnasium`
+</details>
+
+<details>
+<summary><b>🧪 More: computer vision and search</b></summary>
+<br>
+
+- [Object detection with YOLO](https://github.com/dhia1128/Object-Detection-with-YOLO) on blood-cell microscope images
+- [Image segmentation with SAM](https://github.com/dhia1128/Image-Segmentation-with-SAM), compared with classical methods
+- [Flow shop scheduling with Monte Carlo search](https://github.com/dhia1128/Recherche_et_jeux_de_montecarlo)
+</details>
+
+➡️ [All my repositories](https://github.com/dhia1128?tab=repositories)
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,pytorch,tensorflow,sklearn,fastapi,flask,react,spring&perline=11" alt="Python, Java, C, JavaScript, PyTorch, TensorFlow, scikit-learn, FastAPI, Flask, React, Spring"/>
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,github,gcp&perline=11" alt="PostgreSQL, SQLite, Docker, Git, GitHub, Google Cloud"/>
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **ML & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, Gymnasium |
+| **Generative & Agentic AI** | LangChain, LangGraph, Hugging Face, Ollama |
+| **NLP & Retrieval** | spaCy, NLTK, Gensim, FAISS |
+| **Data** | SQL, Pandas, PostgreSQL, Oracle, SQLite, Spark, Hadoop, BigQuery |
+| **APIs & Web** | FastAPI, Flask, SQLAlchemy, Streamlit, React, Spring Boot |
+| **Deployment** | Docker, CI/CD, Git, GitHub, Google Cloud Platform |
+
+## 🎓 Education & certifications
+
+| Period | Program |
+|---|---|
+| 2026 – Present | **Master's in AI, Data and Agentic Systems**, Université Paris Dauphine-PSL |
+| 2023 – 2026 | **Engineering Degree in Data Science**, ENSIT |
+| 2021 – 2023 | **Preparatory Cycle** (math, probability, CS), IPEIEM El Manar |
+
+- 🏅 Agentic AI Certified Foundations Associate, Oracle (Oct 2026)
+- 🏅 Associate Data Scientist, DataCamp (Nov 2025)
+- 🏅 Data Science Certification, CodeQuest (Apr 2025)
+
 ---
 
-### 🌱 Currently Learning / Exploring
+<div align="center">
 
-- Building production-grade ML pipelines (MLOps best practices)
-- Experiment tracking & model versioning (MLflow, DVC, Weights & Biases…)
-- Containerization & orchestration (Docker → Kubernetes basics)
-- Model monitoring & drift detection
-- CI/CD for machine learning projects
+**Working on something in NLP, agentic AI or alignment? [Let's talk](mailto:dhiaarfaoui32@gmail.com).**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffaa,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
-### 🚀 Featured Projects
-
-<!-- Replace with your real repo links & short descriptions -->
-
-- **[Customer Churn Prediction](https://github.com/YOUR_USERNAME/churn-prediction)** — End-to-end ML project with FastAPI deployment & MLflow tracking
-- **[MLOps Mini-Framework](https://github.com/YOUR_USERNAME/mlops-template)** — Template for reproducible ML experiments
-- **[Sentiment Analysis Dashboard](https://github.com/YOUR_USERNAME/sentiment-streamlit)** — Real-time dashboard with model monitoring
-
-→ Check out all my repositories [here](https://github.com/dhia1128?tab=repositories)
-
----
-
-### 📫 Let's connect!
-
-Feel free to reach out if you're working on cool data/ML projects, want to collaborate, or just want to chat about MLOps 😄
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dhia-edinne-arfaoui.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhia-edinne-arfaoui55/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhiaarfaoui32@gmail.com)
-
-Happy coding! 🚀
+</div>
